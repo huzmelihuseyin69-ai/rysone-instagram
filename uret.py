@@ -1,7 +1,7 @@
 """İçerik JSON'undaki her gönderiyi şablona yerleştirip PNG üretir ve taşma denetler.
 kullanım: python3 uret.py icerik/gonderiler.json [id ...]          -> cikti/<id>.png          (hikâye 1080x1920)
           python3 uret.py --gonderi icerik/akis.json [id ...]      -> cikti_gonderi/<id>.png  (gönderi 1080x1350)"""
-import html, json, math, re, subprocess, sys
+import html, json, math, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -83,6 +83,7 @@ def ciz(g):
 if __name__ == "__main__":
     args = sys.argv[1:]
     if args[0] == "--gonderi": BICIM = BICIMLER["gonderi"]; args = args[1:]
+    if os.environ.get("URET_CIKTI"): BICIM = {**BICIM, "klasor": os.environ["URET_CIKTI"]}   # eski çıktıların üzerine yazmamak için
     gonderiler = json.loads(Path(args[0]).read_text(encoding="utf-8"))
     secili = set(args[1:])
     if secili: gonderiler = [g for g in gonderiler if g["id"] in secili]

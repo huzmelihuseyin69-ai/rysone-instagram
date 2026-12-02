@@ -6,12 +6,14 @@ Ortam değişkenleri:
   GORSEL_TABAN_URL              yayin/ klasörünün herkese açık adresi
   BITINCE                       "dur" (varsayılan) ya da "basa_don"
   ZORLA                         "1" ise bugün paylaşılmış olsa da paylaşır
+  KURU                          "1" ise API'ye gitmeden yalnızca neyin paylaşılacağını yazar (deneme)
+  BUGUN                         YYYY-MM-DD, yalnızca deneme için tarihi geçersiz kılar
 """
 import json
 import os
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -19,6 +21,7 @@ import requests
 KOK = Path(__file__).parent
 DURUM = KOK / "durum.json"
 API_SURUM = os.environ.get("GRAPH_SURUM", "v23.0")
+ARALIK_GUN = {"hikaye": 1, "gonderi": 2}   # iki paylaşım arasındaki en az gün (gönderi 2 günde 1)
 ETIKETLER = "#rysone #yapayzeka #randevu #işletme #müşterihizmetleri #dijitalasistan #küçükişletme"
 
 
@@ -50,14 +53,16 @@ def main():
     taban_url = os.environ["GORSEL_TABAN_URL"].rstrip("/")
     bitince = os.environ.get("BITINCE", "dur")
     zorla = os.environ.get("ZORLA") == "1"
+    kuru = os.environ.get("KURU") == "1"
 
     gorseller = sorted(p.name for p in (KOK / "yayin" / tur).glob("*.jpg"))
     tum_durum = json.loads(DURUM.read_text()) if DURUM.exists() else {}
     durum = tum_durum.get(tur, {"siradaki": 0})
-    bugun = datetime.now(timezone(timedelta(hours=3))).date().isoformat()
+    bugun = os.environ.get("BUGUN") or datetime.now(timezone(timedelta(hours=3))).date().isoformat()
 
-    if durum.get("son_tarih") == bugun and not zorla:
-        print(f"{tur}: bugün zaten paylaşıldı, atlanıyor.")
+    son = durum.get("son_tarih")
+    if son and not zorla and (date.fromisoformat(bugun) - date.fromisoformat(son)).days < ARALIK_GUN[tur]:
+        print(f"{tur}: son paylaşım {son}, en az {ARALIK_GUN[tur]} gün arayla paylaşılır; atlanıyor.")
         return
 
     i = durum["siradaki"]
@@ -71,6 +76,9 @@ def main():
     url = f"{taban_url}/{tur}/{ad}"
     taban = api_tabani(token)
     print(f"{tur} paylaşılıyor ({i + 1}/{len(gorseller)}): {url}")
+    if kuru:
+        print("KURU: API çağrılmadı." + (f"\n--- açıklama ---\n{aciklama(ad)}" if tur == "gonderi" else ""))
+        return
 
     veri = {"image_url": url, "access_token": token}
     if tur == "hikaye":

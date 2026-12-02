@@ -1,14 +1,4 @@
 {
-  "hikaye": {
-    "siradaki": 40,
-    "son_tarih": "2026-11-28",
-    "son_gorsel": "40_oto_servis.jpg",
-    "son_medya_id": "18039433946668395"
-  },
-  "gonderi": {
-    "siradaki": 40,
-    "son_tarih": "2026-11-29",
-    "son_gorsel": "40_unutulan_randevu.jpg",
-    "son_medya_id": "18121886954003502"
-  }
+  "hikaye": {"siradaki": 0, "son_tarih": null},
+  "gonderi": {"siradaki": 0, "son_tarih": null}
 }

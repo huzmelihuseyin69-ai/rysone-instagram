@@ -1,81 +1,1112 @@
 [
-  {"id": "01_gece_0300", "sablon": "buyuk_soz", "tema": "mavi", "filigran": "7/24", "ince_baslik": "Gece 03:00'te\ngelen mesaj da", "kalin_baslik": "cevapsız\nkalmaz.", "bilgi": "Rysone 7/24 yanıtlar, randevuyu kendisi oluşturur.", "buton": "HEMEN DENE"},
-
-  {"id": "02_dis_klinigi", "sablon": "sohbet", "tema": "acik", "rozet": "DİŞ KLİNİKLERİ İÇİN", "baslik": "Hasta yazdı,", "vurgu": "randevu hazır.", "asistan_adi": "Klinik Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Dişim çok ağrıyor, yarın bakabilir misiniz?", "saat": "23:41"}, {"kim": "asistan", "metin": "Geçmiş olsun! Yarın **10:00** ve **14:30** müsait. Hangisi size uygun?", "saat": "23:41"}, {"kim": "musteri", "metin": "10:00 olsun lütfen.", "saat": "23:42"}, {"kim": "asistan", "metin": "Yarın 10:00 muayene randevunuz oluşturuldu. Sabah size hatırlatma göndereceğim.", "saat": "23:42"}], "alt_metin": "Gece yarısı gelen hasta mesajı bile **sabahı beklemeden** randevuya dönüşür.", "buton": ""},
-
-  {"id": "03_mesai_bitti", "sablon": "soru", "tema": "gece", "soru_boyut": "142px", "soru": "MESAİ BİTTİ.\nMÜŞTERİ YAZDI.\n**ŞİMDİ NE OLACAK?**", "cevap": "Rysone ile cevap sabahı beklemez. Müşterin **yazdığı anda yanıtını alır**, randevusu oluşur.", "buton": "BİLGİ AL"},
-
-  {"id": "04_sen_uyurken", "sablon": "bildirim", "tema": "mor", "ince_baslik": "Sen uyurken", "kalin_baslik": "randevuların doluyor.", "saat": "03:22", "tarih": "Salı, gece", "bildirimler": [{"baslik": "Yeni randevu", "metin": "Cilt bakımı · Yarın 15:30", "zaman": "02:14"}, {"baslik": "Yeni randevu", "metin": "Lazer epilasyon · Cuma 11:00", "zaman": "02:41"}, {"baslik": "Soru yanıtlandı", "metin": "Fiyat bilgisi gönderildi", "zaman": "03:05"}], "alt_metin": "Sabah uyandığında işin **çoktan başlamış** olur."},
-
-  {"id": "05_rysonesuz_rysone_ile", "sablon": "karsilastirma", "tema": "acik", "etiket": "Fark nerede?", "baslik": "Aynı işletme,\niki farklı gün.", "sol_baslik": "Rysone'suz", "sol_maddeler": ["Mesajlar saatlerce bekler", "Mesai dışı = kaçan müşteri", "Aynı sorulara tekrar tekrar cevap", "Randevular defterde karışır"], "sag_baslik": "Rysone ile", "sag_maddeler": ["Saniyeler içinde yanıt", "7/24 açık", "Sık sorular otomatik", "Randevular tek panelde"], "buton": "HEMEN DENE"},
-
-  {"id": "06_hic_kapanmaz", "sablon": "sayi", "tema": "mavi", "etiket": "Rysone'un çalışma saatleri", "sayi": "7/24", "birim": "açık", "baslik": "Hiç kapanmaz.", "metin": "Gece, hafta sonu, bayram. Müşterin ne zaman yazarsa yazsın cevap hazır.", "buton": ""},
-
-  {"id": "07_nasil_calisir", "sablon": "adimlar", "tema": "acik", "etiket": "Merak edenler için", "baslik": "Rysone nasıl\nçalışır?", "adimlar": [{"baslik": "Müşteri yazar", "metin": "Instagram'dan, WhatsApp'tan ya da web sitenden."}, {"baslik": "Rysone anlar", "metin": "Sorusunu yanıtlar, ne istediğini netleştirir."}, {"baslik": "Randevu oluşur", "metin": "Uygun saati bulur, kaydı açar, hatırlatır."}, {"baslik": "Sen sadece bakarsın", "metin": "Her şey panelinde hazır bekler."}], "buton": "DM'DEN YAZ"},
-
-  {"id": "08_ayni_soru", "sablon": "sektorler", "tema": "gece", "etiket": "20+ sektör", "baslik": "Hepsinde aynı soru:", "vurgu": "“Müsait misiniz?”", "etiketler": ["Diş kliniği", "Güzellik merkezi", "Kuaför", "Berber", "Veteriner", "Diyetisyen", "Fizyoterapi", "Psikolog", "Restoran", "Halı yıkama", "Oto servis", "Emlak", "Spor salonu", "Pilates", "Dövme stüdyosu", "Fotoğrafçı"], "alt_metin": "Cevabı Rysone verir, **randevuyu da o oluşturur.**", "buton": "HEMEN DENE"},
-
-  {"id": "09_ipucu_cevap_hizi", "sablon": "ipucu", "tema": "acik", "etiket": "İşletmeler için ipucu", "no": "01", "baslik": "Cevap hızı satışı belirler.", "metin": "Mesaj atan müşteri çoğu zaman birden fazla işletmeye yazar. **İlk cevap veren** bir adım öne geçer.", "not": "Rysone her mesaja **saniyeler içinde** cevap verir."},
-
-  {"id": "10_kuafor", "sablon": "sohbet", "tema": "gece", "rozet": "KUAFÖR VE BERBERLER İÇİN", "baslik": "Sen saç kes,", "vurgu": "telefona Rysone baksın.", "asistan_adi": "Salon Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Cumartesi kesim + fön için yer var mı?", "saat": "18:20"}, {"kim": "asistan", "metin": "Cumartesi **11:00** ve **16:00** boş. Hangi saati ayırayım?", "saat": "18:20"}, {"kim": "musteri", "metin": "16:00 iyi olur.", "saat": "18:21"}, {"kim": "asistan", "metin": "Cumartesi 16:00 kesim + fön randevunuz hazır. Görüşmek üzere!", "saat": "18:21"}], "alt_metin": "Makas elindeyken gelen mesajlar **artık beklemiyor.**", "buton": ""},
-
-  {"id": "11_isine_odaklan", "sablon": "buyuk_soz", "tema": "acik", "filigran": "AI", "ince_baslik": "Sen işine odaklan,", "kalin_baslik": "mesajları\nRysone yanıtlasın.", "bilgi": "Fiyat, adres, uygun saat... Rysone hepsini bilir.", "buton": "BİLGİ AL"},
-
-  {"id": "12_vazgecen_musteri", "sablon": "soru", "tema": "mavi", "soru_boyut": "140px", "soru": "KAÇ MÜŞTERİ\nCEVAP BEKLERKEN\n**VAZGEÇTİ?**", "cevap": "Bilmiyorsan sorun büyük olabilir. Rysone ile **hiçbir mesaj cevapsız kalmaz.**", "buton": "HEMEN DENE"},
-
-  {"id": "13_sabah_manzarasi", "sablon": "bildirim", "tema": "acik", "ince_baslik": "Sabah uyandığında", "kalin_baslik": "seni bu karşılar.", "saat": "08:00", "tarih": "Günaydın", "bildirimler": [{"baslik": "Gece boyunca", "metin": "12 mesaj yanıtlandı", "zaman": "07:59"}, {"baslik": "Yeni randevular", "metin": "4 randevu takvime eklendi", "zaman": "07:59"}, {"baslik": "Hatırlatmalar", "metin": "Bugünkü müşterilere gönderildi", "zaman": "07:30"}], "alt_metin": "Güne **yetişmeye çalışarak değil,** önde başla."},
-
-  {"id": "14_eski_usul_yeni_usul", "sablon": "karsilastirma", "tema": "gece", "etiket": "Eski usul mü, yeni usul mü?", "baslik": "Asistanın\nnasıl çalışıyor?", "sol_baslik": "Eski usul", "sol_maddeler": ["Mesai 09:00–18:00", "Aynı anda tek müşteri", "Yorulur, unutur", "Tatilde iş durur"], "sag_baslik": "Rysone", "sag_maddeler": ["Mesai 7/24", "Aynı anda birçok sohbet", "Her müşteriye aynı özen", "Tatilde de çalışır"], "buton": ""},
-
-  {"id": "15_otuz_saniye", "sablon": "sayi", "tema": "acik", "etiket": "Bir randevu ne kadar sürmeli?", "sayi": "30 sn", "birim": "yeter", "baslik": "Soru, saat, onay.", "metin": "Müşterin tek bir sohbette randevusunu alır. Telefon trafiği yok, bekleme yok.", "buton": "DM'DEN YAZ"},
-
-  {"id": "16_mesajin_yolculugu", "sablon": "adimlar", "tema": "mor", "etiket": "02:13'te gelen bir mesaj", "baslik": "Bir mesajın\nyolculuğu", "adimlar": [{"baslik": "02:13 · Müşteri yazar", "metin": "“Yarın için fiyat ve müsaitlik öğrenebilir miyim?”"}, {"baslik": "02:13 · Rysone yanıtlar", "metin": "Fiyatı söyler, uygun saatleri sıralar."}, {"baslik": "02:14 · Saat seçilir", "metin": "Müşteri seçer, Rysone onaylar."}, {"baslik": "02:15 · Randevu hazır", "metin": "Sen uyurken takvimine eklenir."}], "buton": "HEMEN DENE"},
-
-  {"id": "17_ipucu_hatirlatma", "sablon": "ipucu", "tema": "gece", "etiket": "İşletmeler için ipucu", "no": "02", "baslik": "Hatırlatma gönder, koltuk boş kalmasın.", "metin": "Randevudan önce gönderilen kısa bir mesaj, **unutulan randevuların** önüne geçer.", "not": "Rysone hatırlatmaları **otomatik** gönderir."},
-
-  {"id": "18_hali_yikama", "sablon": "sohbet", "tema": "mavi", "rozet": "HALI YIKAMA İÇİN", "baslik": "Adres, saat, teslim:", "vurgu": "tek sohbette.", "asistan_adi": "Halı Yıkama Asistanı", "mesajlar": [{"kim": "musteri", "metin": "3 halım var, yarın alabilir misiniz?", "saat": "21:05"}, {"kim": "asistan", "metin": "Elbette! Adresinizi ve uygun saat aralığınızı yazar mısınız?", "saat": "21:05"}, {"kim": "musteri", "metin": "Moda, öğleden sonra olur.", "saat": "21:06"}, {"kim": "asistan", "metin": "Yarın **14:00–16:00** arası ekibimiz kapınızda olacak.", "saat": "21:06"}], "alt_metin": "Sipariş alırken **not tutmana gerek kalmaz.**", "buton": ""},
-
-  {"id": "19_sektorun_ne_olursa", "sablon": "sektorler", "tema": "acik", "etiket": "Kimler için?", "baslik": "Sektörün ne olursa olsun,", "vurgu": "müşterin yazıyor.", "etiketler": ["Klinik", "Estetik", "Masaj & SPA", "Tırnak stüdyosu", "Kafe", "Otel", "Pansiyon", "Eğitim kurumu", "Dil kursu", "Oto kiralama", "Tadilat", "Temizlik", "Organizasyon", "Butik", "E-ticaret"], "alt_metin": "Rysone işletmeni öğrenir, **senin dilinle** konuşur.", "buton": "BİLGİ AL"},
-
-  {"id": "20_tek_panel", "sablon": "buyuk_soz", "tema": "gece", "filigran": "DM", "ince_baslik": "Instagram,\nWhatsApp, web...", "kalin_baslik": "Hepsi tek\npanelde.", "bilgi": "Uygulamalar arasında koşturma yok. Tüm mesajlar tek yerde.", "buton": "HEMEN DENE"},
-
-  {"id": "21_ayni_soru_kac_kez", "sablon": "soru", "tema": "acik", "soru_boyut": "132px", "soru": "AYNI SORUYA\nBUGÜN KAÇ KEZ\n**CEVAP VERDİN?**", "cevap": "“Fiyat ne?”, “Adres nerede?”, “Kaça kadar açıksınız?” Sık soruları **Rysone yanıtlasın.**", "buton": ""},
-
-  {"id": "22_tatilde_bile", "sablon": "bildirim", "tema": "gece", "ince_baslik": "Tatildeyken bile", "kalin_baslik": "işin dönüyor.", "saat": "14:30", "tarih": "Pazar, tatil", "bildirimler": [{"baslik": "Yeni müşteri", "metin": "Instagram'dan randevu aldı", "zaman": "14:02"}, {"baslik": "Yeni müşteri", "metin": "WhatsApp'tan randevu aldı", "zaman": "13:47"}, {"baslik": "Randevu değişti", "metin": "Müşteri saatini salıya aldı", "zaman": "12:15"}], "alt_metin": "Telefonu kenara bırak. **Rysone nöbette.**"},
-
-  {"id": "23_telefon_vs_rysone", "sablon": "karsilastirma", "tema": "mavi", "etiket": "Hangisi daha rahat?", "baslik": "Telefon mu,\nRysone mu?", "sol_baslik": "Telefon", "sol_maddeler": ["Meşgul çalar", "Not almayı unutursun", "Gece kapalı", "Aynı anda tek arama"], "sag_baslik": "Rysone", "sag_maddeler": ["Herkese anında cevap", "Her şey kayıtlı", "Gece de açık", "Aynı anda çok müşteri"], "buton": "DM'DEN YAZ"},
-
-  {"id": "24_yirmi_sektor", "sablon": "sayi", "tema": "gece", "etiket": "Farklı işler, aynı ihtiyaç", "sayi": "20+", "birim": "sektör", "baslik": "Ortak ihtiyaç: hızlı cevap.", "metin": "Klinikten kuaföre, restorandan oto servise. Rysone her işletmenin diline uyum sağlar.", "buton": "HEMEN DENE"},
-
-  {"id": "25_uc_adimda_kurulum", "sablon": "adimlar", "tema": "acik", "etiket": "Başlamak kolay", "baslik": "3 adımda\nRysone'a geç", "adimlar": [{"baslik": "Bize ulaş", "metin": "0536 919 89 86'yı ara ya da DM'den yaz."}, {"baslik": "İşletmeni tanıt", "metin": "Hizmetlerin, fiyatların, çalışma saatlerin."}, {"baslik": "Yayına al", "metin": "Rysone müşterilerine cevap vermeye başlasın."}], "buton": "BİLGİ AL"},
-
-  {"id": "26_restoran", "sablon": "sohbet", "tema": "gece", "rozet": "RESTORAN VE KAFELER İÇİN", "baslik": "Sen servis yap,", "vurgu": "rezervasyonu Rysone alsın.", "asistan_adi": "Rezervasyon Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Cuma akşamı 4 kişilik masa var mı?", "saat": "19:48"}, {"kim": "asistan", "metin": "Cuma **20:00** ve **21:30** için masa müsait. Hangisini ayırayım?", "saat": "19:48"}, {"kim": "musteri", "metin": "20:00, cam kenarı olursa süper.", "saat": "19:49"}, {"kim": "asistan", "metin": "Cuma 20:00, 4 kişilik cam kenarı masanız ayrıldı.", "saat": "19:49"}], "alt_metin": "Yoğun saatlerde **telefon çalmaz,** rezervasyon yine gelir.", "buton": "BİLGİ AL"},
-
-  {"id": "27_ipucu_fiyat_soran", "sablon": "ipucu", "tema": "mavi", "etiket": "İşletmeler için ipucu", "no": "03", "baslik": "Fiyat soranı kaçırma.", "metin": "Fiyat soran müşteri ilgilidir. Hızlı bir yanıt ve **net bir sonraki adım** (randevu) onu müşteriye çevirir.", "not": "Rysone fiyatı söyler, **randevuyu da önerir.**"},
-
-  {"id": "28_kacan_mesaj", "sablon": "buyuk_soz", "tema": "mor", "filigran": "0", "ince_baslik": "Kaçan mesaj,", "kalin_baslik": "kaçan müşteri\ndemek.", "bilgi": "Rysone her mesajı saniyeler içinde yanıtlar.", "buton": "HEMEN DENE"},
-
-  {"id": "29_izin_almayan_asistan", "sablon": "soru", "tema": "gece", "soru_boyut": "140px", "soru": "ASİSTANIN\nHİÇ İZİN\n**ALMASA?**", "cevap": "Rysone bayramda, gece yarısı, hafta sonu **çalışmaya devam eder.**", "buton": ""},
-
-  {"id": "30_musteri_hatirlatma", "sablon": "bildirim", "tema": "mavi", "ince_baslik": "Müşterine giden", "kalin_baslik": "hatırlatma da Rysone'dan.", "saat": "09:00", "tarih": "Randevudan bir gün önce", "bildirimler": [{"baslik": "Randevu hatırlatması", "metin": "Yarın 10:00 diş kontrolünüz var. Gelemiyorsanız yazmanız yeterli.", "zaman": "09:00"}, {"baslik": "Müşteri yanıtladı", "metin": "“Geleceğim, teşekkürler!”", "zaman": "09:04"}], "alt_metin": "Unutulan randevu yok, **boş kalan saat yok.**"},
-
-  {"id": "31_kimler_icin", "sablon": "sektorler", "tema": "mor", "etiket": "Rysone kimler için?", "baslik": "Randevu ya da mesajla", "vurgu": "çalışan herkes için.", "etiketler": ["Doktor", "Diş hekimi", "Güzellik uzmanı", "Kuaför", "Eğitmen", "Danışman", "Avukat", "Mimar", "Veteriner", "Antrenör", "Terapist", "Servis"], "alt_metin": "Senin sektörün listede yok mu? **Yine de yaz,** konuşalım.", "buton": "DM'DEN YAZ"},
-
-  {"id": "32_manuel_otomatik", "sablon": "karsilastirma", "tema": "acik", "etiket": "Takip nasıl yapılıyor?", "baslik": "Elle takip mi,\notomatik mi?", "sol_baslik": "Elle", "sol_maddeler": ["Hatırlatmaları tek tek yaz", "Randevular kâğıtta", "Kim ne sordu, unutulur", "Akşam yine mesaj trafiği"], "sag_baslik": "Rysone ile", "sag_maddeler": ["Hatırlatma kendiliğinden gider", "Randevular panelde", "Her sohbet kayıtlı", "Akşamın sana kalır"], "buton": "HEMEN DENE"},
-
-  {"id": "33_veteriner", "sablon": "sohbet", "tema": "gece", "rozet": "VETERİNER KLİNİKLERİ İÇİN", "baslik": "Patili dostlar da", "vurgu": "beklemesin.", "asistan_adi": "Veteriner Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Kedimin aşı zamanı geldi, hangi gün gelebilirim?", "saat": "20:12"}, {"kim": "asistan", "metin": "Çarşamba **11:00** ve Perşembe **15:00** müsait. Kedinizin adı nedir?", "saat": "20:12"}, {"kim": "musteri", "metin": "Pamuk. Perşembe olsun.", "saat": "20:13"}, {"kim": "asistan", "metin": "Perşembe 15:00'te Pamuk'un aşı randevusu oluşturuldu.", "saat": "20:13"}], "alt_metin": "Muayenedeyken gelen mesajlar **randevuya dönüşür.**", "buton": ""},
-
-  {"id": "34_tek_panel_sayi", "sablon": "sayi", "tema": "mor", "etiket": "Kaç uygulama açık tutuyorsun?", "sayi": "1", "birim": "panel", "baslik": "Tüm kanallar tek ekranda.", "metin": "Instagram, WhatsApp ve web sitenden gelen tüm mesajlar Rysone panelinde toplanır.", "buton": "BİLGİ AL"},
-
-  {"id": "35_sesli_asistan", "sablon": "adimlar", "tema": "gece", "etiket": "Sadece yazmaz, konuşur da", "baslik": "Rysone müşterini\narar.", "adimlar": [{"baslik": "Müşteri başvurur", "metin": "Reklamdan ya da form üzerinden."}, {"baslik": "Rysone arar", "metin": "Doğal bir sesle kendini tanıtır."}, {"baslik": "Soruları yanıtlar", "metin": "Hizmeti anlatır, itirazları karşılar."}, {"baslik": "Randevuyu oluşturur", "metin": "Müşteriye uygun saati bulup kaydeder."}], "buton": "HEMEN DENE"},
-
-  {"id": "36_ipucu_sik_sorular", "sablon": "ipucu", "tema": "acik", "etiket": "İşletmeler için ipucu", "no": "04", "baslik": "Sık soruları bir kez yaz.", "metin": "Adres, çalışma saatleri, fiyatlar... Bunları bir kez anlat, **her seferinde yeniden yazma.**", "not": "Rysone'a bir kez öğret, **her seferinde o yanıtlasın.**"},
-
-  {"id": "37_guzellik_merkezi", "sablon": "sohbet", "tema": "mor", "rozet": "GÜZELLİK MERKEZLERİ İÇİN", "baslik": "Fiyat soran müşteri", "vurgu": "randevuyla dönsün.", "asistan_adi": "Güzellik Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Lazer epilasyon fiyatı ne kadar?", "saat": "22:30"}, {"kim": "asistan", "metin": "Bölgeye göre değişiyor. Hangi bölge için düşünüyorsunuz?", "saat": "22:30"}, {"kim": "musteri", "metin": "Bacak.", "saat": "22:31"}, {"kim": "asistan", "metin": "Fiyatı ve paketleri ön görüşmede netleştirelim. **Perşembe 18:00** uygun mu?", "saat": "22:31"}], "alt_metin": "Sadece fiyat vermez, **müşteriyi randevuya taşır.**", "buton": ""},
-
-  {"id": "38_sinirsiz_sabir", "sablon": "buyuk_soz", "tema": "acik", "filigran": "100", "ince_baslik": "Bir asistan,", "kalin_baslik": "sınırsız sabır.", "bilgi": "Aynı soruyu 100. kez de aynı nezaketle yanıtlar.", "buton": "DM'DEN YAZ"},
-
-  {"id": "39_telefon_caliyor", "sablon": "soru", "tema": "mor", "soru_boyut": "122px", "soru": "TELEFON ÇALARKEN\nMÜŞTERİNE Mİ\n**BAKIYORSUN,**\n**TELEFONA MI?**", "cevap": "İkisini birden yapmana gerek yok. **Mesajlar Rysone'da,** sen karşındaki müşteride.", "buton": "HEMEN DENE"},
-
-  {"id": "40_oto_servis", "sablon": "sohbet", "tema": "acik", "rozet": "OTO SERVİSLER İÇİN", "baslik": "Bakım randevusu", "vurgu": "kendiliğinden gelsin.", "asistan_adi": "Servis Asistanı", "mesajlar": [{"kim": "musteri", "metin": "Arabamın periyodik bakımı için yer var mı?", "saat": "08:15"}, {"kim": "asistan", "metin": "Elbette. Aracınızın marka ve modelini yazar mısınız?", "saat": "08:15"}, {"kim": "musteri", "metin": "2020 model bir sedan.", "saat": "08:16"}, {"kim": "asistan", "metin": "**Salı 09:00** için bakım randevunuz oluşturuldu. Tahmini süre 2 saat.", "saat": "08:16"}], "alt_metin": "Ustalar işinde, **randevular Rysone'da.**", "buton": ""}
+ {
+  "id": "01_whatsapp_musterideyken",
+  "sablon": "buyuk_soz",
+  "tema": "mor",
+  "filigran": "WA",
+  "ince_baslik": "Sen müşterideyken\ngelen mesaja",
+  "kalin_baslik": "asistanın\ncevap verir.",
+  "bilgi": "WhatsApp'tan gelen soruyu yanıtlar, randevu için ad ve saati not eder.",
+  "buton": "HEMEN DENE"
+ },
+ {
+  "id": "02_tek_gonderim",
+  "sablon": "sayi",
+  "tema": "mavi",
+  "etiket": "Toplu WhatsApp mesajı",
+  "sayi": "1",
+  "birim": "gönderim",
+  "baslik": "Tüm listene tek seferde.",
+  "metin": "Kampanya ya da duyuru, işletmenin adı ve logosuyla herkesin WhatsApp'ına gider.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "03_telefonun_titredi",
+  "sablon": "bildirim",
+  "tema": "acik",
+  "ince_baslik": "Telefonun titredi:",
+  "kalin_baslik": "yeni randevu geldi.",
+  "saat": "10:47",
+  "tarih": "Perşembe",
+  "bildirimler": [
+   {
+    "baslik": "Yeni randevu",
+    "metin": "Ayşe K. · Saç boyama · Cumartesi 13:00",
+    "zaman": "10:12"
+   },
+   {
+    "baslik": "Randevu güncellendi",
+    "metin": "Selin A. · Fön · Bugün 17:30'a alındı",
+    "zaman": "10:29"
+   },
+   {
+    "baslik": "Yeni randevu",
+    "metin": "Zeynep D. · Keratin bakım · Pazartesi 11:00",
+    "zaman": "10:46"
+   }
+  ],
+  "alt_metin": "Kim, ne zaman, ne istedi; **hepsi tek listede.**"
+ },
+ {
+  "id": "04_tek_tek_arama",
+  "sablon": "soru",
+  "tema": "gece",
+  "soru": "MÜŞTERİLERİNİ\nTEK TEK SEN Mİ\n**ARIYORSUN?**",
+  "cevap": "Sesli asistan senin yerine arar, randevu hatırlatır ve **görüşme özetini sana iletir.**",
+  "buton": ""
+ },
+ {
+  "id": "05_mobilya_site_sohbeti",
+  "sablon": "sohbet",
+  "tema": "mavi",
+  "rozet": "MOBİLYA MAĞAZALARI İÇİN",
+  "baslik": "Sitene gece girdi,",
+  "vurgu": "cevapsız kalmadı.",
+  "asistan_adi": "Mağaza Asistanı",
+  "mesajlar": [
+   {
+    "kim": "musteri",
+    "metin": "Merhaba, köşe koltuğun gri rengi stokta var mı?",
+    "saat": "23:18"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Gri renk **mağazada mevcut**. Ölçü ve teslimat bilgisi de ister misiniz?",
+    "saat": "23:18"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Evet, salonum 4 metre. Sığar mı?",
+    "saat": "23:19"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Bu model 3,2 metre, rahat sığar. Ad ve numaranızı bırakır mısınız?",
+    "saat": "23:19"
+   }
+  ],
+  "alt_metin": "Web sitendeki sohbet kutusu da **aynı asistanla** çalışır.",
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "06_randevu_aliyorsan",
+  "sablon": "sektorler",
+  "tema": "gece",
+  "etiket": "Kimler için?",
+  "baslik": "Randevu alıyorsan,",
+  "vurgu": "sistem sana göre.",
+  "etiketler": [
+   "Diş kliniği",
+   "Kuaför",
+   "Berber",
+   "Güzellik merkezi",
+   "Veteriner",
+   "Diyetisyen",
+   "Fizyoterapi",
+   "Restoran",
+   "Kafe",
+   "Halı yıkama",
+   "Oto servis",
+   "Eğitim kurumu",
+   "Mobilya mağazası",
+   "Spor salonu",
+   "Otel"
+  ],
+  "alt_metin": "Hangi işte olursan ol, **mesajın cevapsız kalmaz.**",
+  "buton": ""
+ },
+ {
+  "id": "07_ipucu_mesai_disi",
+  "sablon": "ipucu",
+  "tema": "mor",
+  "etiket": "İşletmeler için ipucu",
+  "no": "01",
+  "baslik": "Mesai dışı mesajları say.",
+  "metin": "Bir hafta boyunca akşam ve hafta sonu gelen mesajları not et. **Kaçının sabahı beklediğini** gör.",
+  "not": "Rysone bu mesajlara **o an** cevap verir."
+ },
+ {
+  "id": "08_uc_adimda_kampanya",
+  "sablon": "adimlar",
+  "tema": "acik",
+  "etiket": "Toplu mesaj nasıl gider?",
+  "baslik": "3 adımda\nkampanya",
+  "adimlar": [
+   {
+    "baslik": "Mesajı hazırla",
+    "metin": "Metin, görsel ve düğmeyi hazır kalıba yerleştir."
+   },
+   {
+    "baslik": "WhatsApp onaylar",
+    "metin": "Şablon en geç 24 saat içinde onaylanır."
+   },
+   {
+    "baslik": "Listene gider",
+    "metin": "Seçtiğin kişilere, adlarıyla birlikte ulaşır."
+   }
+  ],
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "09_sms_mi_whatsapp_mi",
+  "sablon": "karsilastirma",
+  "tema": "mavi",
+  "etiket": "SMS mi, WhatsApp mı?",
+  "baslik": "Aynı kampanya,\niki farklı kanal.",
+  "sol_baslik": "SMS",
+  "sol_maddeler": [
+   "160 karakter sınırı",
+   "Görsel ya da video yok",
+   "Dokunulacak düğme yok",
+   "Gönderen bir numara"
+  ],
+  "sag_baslik": "WhatsApp",
+  "sag_maddeler": [
+   "Uzun ve rahat metin",
+   "Görsel, video, PDF",
+   "Ara, siteyi aç, kodu kopyala",
+   "İşletme adı ve logo"
+  ],
+  "buton": ""
+ },
+ {
+  "id": "10_panel_yardimcisi",
+  "sablon": "sohbet",
+  "tema": "acik",
+  "rozet": "PANELDEKİ YARDIMCI",
+  "baslik": "Söyle yeter,",
+  "vurgu": "ayar değişsin.",
+  "asistan_adi": "Panel Yardımcısı",
+  "mesajlar": [
+   {
+    "kim": "musteri",
+    "metin": "Pazar günleri artık 11:00'de açıyoruz.",
+    "saat": "09:02"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Pazar saatini **11:00–18:00** yapayım mı? Asistan da müşterilere bunu söyler.",
+    "saat": "09:02"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Evet, onaylıyorum.",
+    "saat": "09:03"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Güncellendi. Pazar sabahı gelen sorulara artık yeni saatle cevap veriliyor.",
+    "saat": "09:03"
+   }
+  ],
+  "alt_metin": "Hizmet, fiyat ve saatleri panelden **kendin değiştirirsin.**",
+  "buton": ""
+ },
+ {
+  "id": "11_kampanya_aramasi",
+  "sablon": "buyuk_soz",
+  "tema": "mor",
+  "filigran": "ARA",
+  "ince_baslik": "Kampanyanı\nduyurmak için",
+  "kalin_baslik": "telefona\nsarılma.",
+  "bilgi": "Sesli asistan listeni arar, kampanyayı anlatır, ilgilenenleri not eder.",
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "12_restoran_dogum_gunu",
+  "sablon": "sohbet",
+  "tema": "gece",
+  "rozet": "RESTORAN VE KAFELER İÇİN",
+  "baslik": "Doğum günü mesajı gitti,",
+  "vurgu": "masa ayrıldı.",
+  "asistan_adi": "Restoran Asistanı",
+  "mesajlar": [
+   {
+    "kim": "asistan",
+    "metin": "Merhaba Elif Hanım, doğum gününüz kutlu olsun! Bu hafta için size özel **indirim** tanımlandı.",
+    "saat": "12:00"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Ne güzel, teşekkürler! Cumartesi akşam 4 kişi gelebilir miyiz?",
+    "saat": "12:47"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Tabii! Cumartesi **20:00** için 4 kişilik masa uygun. Ayırayım mı?",
+    "saat": "12:47"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Evet, ayırın lütfen.",
+    "saat": "12:48"
+   }
+  ],
+  "alt_metin": "Mesaj kişiye adıyla gider, yanıt **aynı sohbette** gelir.",
+  "buton": ""
+ },
+ {
+  "id": "13_ipucu_adiyla_seslen",
+  "sablon": "ipucu",
+  "tema": "mor",
+  "etiket": "Toplu mesaj ipucu",
+  "no": "02",
+  "baslik": "Kişiye adıyla seslen.",
+  "metin": "“Değerli müşterimiz” yerine “Merhaba Ayşe Hanım” yaz. Ad, tarih ve tutar **her kişiye ayrı** yazılır.",
+  "not": "Tek mesaj hazırlarsın, **herkes kendi adını** görür."
+ },
+ {
+  "id": "14_defter_yok",
+  "sablon": "sayi",
+  "tema": "gece",
+  "etiket": "Randevu ve sipariş takibi",
+  "sayi": "1",
+  "birim": "liste",
+  "baslik": "Defter yok, karışıklık yok.",
+  "metin": "Asistanın aldığı her randevu telefonunda ve bilgisayarında aynı listede durur.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "15_yanitlar_geliyor",
+  "sablon": "karsilastirma",
+  "tema": "acik",
+  "etiket": "Toplu mesaj paneli",
+  "baslik": "Kampanya gitti,\nyanıtlar nerede?",
+  "sol_baslik": "Dağınık",
+  "sol_maddeler": [
+   "Yanıtlar farklı yerlere düşer",
+   "Kim yanıt verdi karışır",
+   "Durdur diyeni hatırlamak zor",
+   "Tek tek cevap yazılır"
+  ],
+  "sag_baslik": "Panelde",
+  "sag_maddeler": [
+   "Yanıtlar tek listede",
+   "Kim okudu, kim yanıt verdi",
+   "Durdur diyene mesaj gitmez",
+   "Cevabı panelden verirsin"
+  ],
+  "buton": ""
+ },
+ {
+  "id": "16_ise_ekibe_ver",
+  "sablon": "adimlar",
+  "tema": "mavi",
+  "etiket": "Ekiple çalışanlar için",
+  "baslik": "İşi ekibe\nburadan ver.",
+  "adimlar": [
+   {
+    "baslik": "Kayıt düşer",
+    "metin": "Yeni randevu ya da sipariş listeye eklenir."
+   },
+   {
+    "baslik": "İşi atarsın",
+    "metin": "Kaydı ekipten ilgili kişiye verirsin."
+   },
+   {
+    "baslik": "Herkes görür",
+    "metin": "Kimin neyle uğraştığı uygulamada görünür."
+   }
+  ],
+  "buton": ""
+ },
+ {
+  "id": "17_cevap_yazarken",
+  "sablon": "soru",
+  "tema": "gece",
+  "soru": "CEVAP YAZARKEN\nİKİ MÜŞTERİ\n**DAHA YAZDI.**",
+  "cevap": "Asistan aynı anda **herkesle ayrı ayrı** konuşur. Kimse sıra beklemez.",
+  "buton": ""
+ },
+ {
+  "id": "18_kamera_yok_set_yok",
+  "sablon": "buyuk_soz",
+  "tema": "acik",
+  "filigran": "9:16",
+  "ince_baslik": "Kamera yok, set yok,\noyuncu yok.",
+  "kalin_baslik": "Video\nhazır.",
+  "bilgi": "Konuyu ilet, senaryoyu onayla; dikey tanıtım videon hazırlanır.",
+  "buton": "ÖRNEK VİDEO İSTE"
+ },
+ {
+  "id": "19_her_isin_duyurusu",
+  "sablon": "sektorler",
+  "tema": "mavi",
+  "etiket": "Toplu mesaj",
+  "baslik": "Her işin duyurusu var:",
+  "vurgu": "tek mesajla herkese.",
+  "etiketler": [
+   "Yeni dönem kaydı",
+   "Deneme dersi",
+   "Taksit günü",
+   "Veli duyurusu",
+   "Yeni koleksiyon",
+   "Sezon indirimi",
+   "Teslimat bilgisi",
+   "Randevu günü",
+   "Sizi özledik",
+   "Günün menüsü",
+   "Doğum günü",
+   "Rezervasyon",
+   "Teslim zamanı",
+   "Bakım hatırlatma"
+  ],
+  "alt_metin": "Hepsi işletmenin **adı ve logosuyla** gider.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "20_ipucu_musteriyi_tani",
+  "sablon": "ipucu",
+  "tema": "mor",
+  "etiket": "Küçük işletme notu",
+  "no": "03",
+  "baslik": "Müşterini ikinci kez tanı.",
+  "metin": "Kim geldi, ne yaptırdı, ne zaman geldi? Bunlar kayıtlıysa bir sonraki mesajın **çok daha kişisel** olur.",
+  "not": "Asistanın aldığı her kayıt **müşteri listende** birikir."
+ },
+ {
+  "id": "21_elle_mi_asistanla_mi",
+  "sablon": "karsilastirma",
+  "tema": "gece",
+  "etiket": "Hatırlatma aramaları",
+  "baslik": "Elle mi,\nasistanla mı?",
+  "sol_baslik": "Elle arama",
+  "sol_maddeler": [
+   "Liste uzadıkça gün biter",
+   "Açmayanı tekrar aramak zor",
+   "Cevaplar kâğıtta kalır",
+   "Asıl işin yarım kalır"
+  ],
+  "sag_baslik": "Sesli asistan",
+  "sag_maddeler": [
+   "Liste sırayla aranır",
+   "Cevap not edilir",
+   "Her görüşmenin özeti gelir",
+   "Sen işine devam edersin"
+  ],
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "22_hali_durum_mesaji",
+  "sablon": "sohbet",
+  "tema": "mor",
+  "rozet": "HALI YIKAMA İÇİN",
+  "baslik": "Halın nerede,",
+  "vurgu": "müşterin zaten biliyor.",
+  "asistan_adi": "Halı Yıkama",
+  "mesajlar": [
+   {
+    "kim": "asistan",
+    "metin": "Merhaba Ayşe Hanım, halılarınız yıkandı, kurumada. **Perşembe** teslim edilecek.",
+    "saat": "10:05"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Saat kaçta gelirsiniz?",
+    "saat": "10:31"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Perşembe **14:00–17:00** arası. Uygun değilse başka bir gün seçebilirsiniz.",
+    "saat": "10:31"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Uygun, teşekkürler.",
+    "saat": "10:33"
+   }
+  ],
+  "alt_metin": "Sipariş ilerledikçe **durum mesajı kendiliğinden** gider.",
+  "buton": "AKIŞINI KURALIM"
+ },
+ {
+  "id": "23_durdur_hakki",
+  "sablon": "buyuk_soz",
+  "tema": "acik",
+  "filigran": "DUR",
+  "ince_baslik": "Bir kişi “Durdur”\nyazdıysa",
+  "kalin_baslik": "ona bir daha\nmesaj gitmez.",
+  "bilgi": "Toplu mesaj izin veren kişilere gider. Durdur hakkı hep açıktır.",
+  "buton": ""
+ },
+ {
+  "id": "24_ozetler_geldi",
+  "sablon": "bildirim",
+  "tema": "mavi",
+  "ince_baslik": "Asistan aradı,",
+  "kalin_baslik": "özetler geldi.",
+  "saat": "16:40",
+  "tarih": "Çarşamba",
+  "bildirimler": [
+   {
+    "baslik": "Görüşme özeti",
+    "metin": "Mehmet B. yarınki randevusunu onayladı",
+    "zaman": "15:52"
+   },
+   {
+    "baslik": "Görüşme özeti",
+    "metin": "Selin K. Cuma'ya almak istiyor, dönüş bekliyor",
+    "zaman": "16:10"
+   },
+   {
+    "baslik": "Görüşme özeti",
+    "metin": "Can A. hizmetten memnun, bir öneri bıraktı",
+    "zaman": "16:31"
+   }
+  ],
+  "alt_metin": "Kimi aradı, ne konuştu; **hepsi yazılı.**"
+ },
+ {
+  "id": "25_nereden_yaziyor",
+  "sablon": "soru",
+  "tema": "mor",
+  "soru": "MÜŞTERİN\nSANA NEREDEN\n**YAZIYOR?**",
+  "cevap": "WhatsApp, Instagram ya da web siten. Asistan **müşteri nerede yazarsa orada** cevap verir.",
+  "buton": "DM'DEN YAZ"
+ },
+ {
+  "id": "26_veteriner_pazar",
+  "sablon": "sohbet",
+  "tema": "acik",
+  "rozet": "VETERİNER KLİNİKLERİ İÇİN",
+  "baslik": "Pazar sabahı soru geldi,",
+  "vurgu": "klinik kapalıydı.",
+  "asistan_adi": "Veteriner Asistanı",
+  "mesajlar": [
+   {
+    "kim": "musteri",
+    "metin": "Kedimin aşı zamanı geldi, hafta içi randevu alabilir miyim?",
+    "saat": "08:12"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Tabii! Salı **10:30** ya da Çarşamba **15:00** uygun. Hangisini tercih edersiniz?",
+    "saat": "08:12"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Salı olsun. Adım Deniz, kedimin adı Paşa.",
+    "saat": "08:14"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Not aldım. Salı 10:30'da Paşa'nın aşı randevusu oluşturuldu.",
+    "saat": "08:14"
+   }
+  ],
+  "alt_metin": "Pazartesi açtığında randevu **listende hazır** olur.",
+  "buton": ""
+ },
+ {
+  "id": "27_musterinin_gozunden",
+  "sablon": "karsilastirma",
+  "tema": "gece",
+  "etiket": "Müşterinin gözünden",
+  "baslik": "Mesaj attı.\nSonra ne oldu?",
+  "sol_baslik": "Cevap yoksa",
+  "sol_maddeler": [
+   "Mavi tik var, cevap yok",
+   "Başka işletmeye yazar",
+   "Sorusu aklında kalır",
+   "Bir daha denemeyebilir"
+  ],
+  "sag_baslik": "Asistan varsa",
+  "sag_maddeler": [
+   "Sorusuna o an yanıt",
+   "Fiyat ve saat bilgisi hazır",
+   "Randevu için adı alınır",
+   "Sana bildirim düşer"
+  ],
+  "buton": "HEMEN DENE"
+ },
+ {
+  "id": "28_ipucu_form_bekletme",
+  "sablon": "ipucu",
+  "tema": "mavi",
+  "etiket": "Sesli asistan ipucu",
+  "no": "04",
+  "baslik": "Form dolduranı bekletme.",
+  "metin": "Reklamdan bilgi bırakan kişi o an ilgilidir. Arama ertesi güne kalırsa **ilgisi dağılmış** olabilir.",
+  "not": "Sesli asistan formu dolduranı **hemen** arar."
+ },
+ {
+  "id": "29_kasa_ayni_uygulamada",
+  "sablon": "buyuk_soz",
+  "tema": "mor",
+  "filigran": "KASA",
+  "ince_baslik": "Gün sonu\nhesap kitap",
+  "kalin_baslik": "aynı\nuygulamada.",
+  "bilgi": "Kasa girişini ve masrafları randevularla aynı yerden takip edersin.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "30_guzellik_dm",
+  "sablon": "sohbet",
+  "tema": "acik",
+  "rozet": "GÜZELLİK MERKEZLERİ İÇİN",
+  "baslik": "DM'den soru geldi,",
+  "vurgu": "cevap hemen gitti.",
+  "asistan_adi": "Güzellik Merkezi",
+  "mesajlar": [
+   {
+    "kim": "musteri",
+    "metin": "Kaş laminasyonu yapıyor musunuz? Ne kadar sürüyor?",
+    "saat": "21:36"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Evet, yapıyoruz! İşlem yaklaşık **45 dakika** sürüyor. Size uygun bir gün var mı?",
+    "saat": "21:36"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Perşembe öğleden sonra olur mu?",
+    "saat": "21:38"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Perşembe **16:00** boş. Adınızı ve telefonunuzu yazarsanız randevunuzu kaydedeyim.",
+    "saat": "21:38"
+   }
+  ],
+  "alt_metin": "Instagram DM için de **aynı mantıkla** kurulabilir.",
+  "buton": ""
+ },
+ {
+  "id": "31_dort_adimda_video",
+  "sablon": "adimlar",
+  "tema": "mavi",
+  "etiket": "Tanıtım videosu",
+  "baslik": "4 adımda\nhazır video",
+  "adimlar": [
+   {
+    "baslik": "Konuyu ilet",
+    "metin": "Ürün, hizmet ya da kampanyanı anlat."
+   },
+   {
+    "baslik": "Senaryoyu onayla",
+    "metin": "Taslağı Rysone hazırlar, sen onay verirsin."
+   },
+   {
+    "baslik": "Yapay zekâ üretir",
+    "metin": "Görüntü, ses, müzik, yazı ve logon bir arada."
+   },
+   {
+    "baslik": "Video teslim",
+    "metin": "Instagram, TikTok ve WhatsApp durumu için hazır."
+   }
+  ],
+  "buton": "ÖRNEK VİDEO İSTE"
+ },
+ {
+  "id": "32_gerisi_kendiliginden",
+  "sablon": "bildirim",
+  "tema": "gece",
+  "ince_baslik": "Siparişi aldın,",
+  "kalin_baslik": "gerisi kendiliğinden.",
+  "saat": "14:05",
+  "tarih": "Cuma",
+  "bildirimler": [
+   {
+    "baslik": "Sipariş kaydedildi",
+    "metin": "Yeni sipariş listeye eklendi",
+    "zaman": "13:12"
+   },
+   {
+    "baslik": "Görev iletildi",
+    "metin": "Hazırlık işi ekipten Burak'a gönderildi",
+    "zaman": "13:13"
+   },
+   {
+    "baslik": "Durum mesajı gitti",
+    "metin": "Müşteriye “Siparişiniz yolda” yazıldı",
+    "zaman": "13:58"
+   }
+  ],
+  "alt_metin": "Akış **senin işine göre** kurulur."
+ },
+ {
+  "id": "33_kendin_yazmak",
+  "sablon": "soru",
+  "tema": "mor",
+  "soru": "MÜŞTERİYE\nKENDİN YAZMAK\n**İSTERSEN?**",
+  "cevap": "Sorun değil. Sen mesaj yazdığın an **asistan susar**, sohbet sende devam eder.",
+  "buton": ""
+ },
+ {
+  "id": "34_ayni_numara",
+  "sablon": "sayi",
+  "tema": "mavi",
+  "etiket": "Numara değişmiyor",
+  "sayi": "0",
+  "birim": "yeni numara",
+  "baslik": "Müşterin bildiği numara.",
+  "metin": "Mevcut WhatsApp numaran bağlanır. Müşteri cevabı **senden geliyormuş gibi** görür.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "35_ipucu_ilk_gorusme",
+  "sablon": "ipucu",
+  "tema": "gece",
+  "etiket": "Başlamadan önce",
+  "no": "05",
+  "baslik": "İlk görüşmeye bunu getir.",
+  "metin": "Hizmet listen, çalışma saatlerin ve en sık gelen sorular. Sistemi **bunlara göre** kurarız.",
+  "not": "Teknik bilgi gerekmez; **kurulumu biz yaparız.**"
+ },
+ {
+  "id": "36_klinik_hatirlatma_aramasi",
+  "sablon": "sohbet",
+  "tema": "acik",
+  "rozet": "KLİNİKLER İÇİN SESLİ ASİSTAN",
+  "baslik": "Asistan aradı,",
+  "vurgu": "randevu onaylandı.",
+  "asistan_adi": "Sesli Asistan",
+  "durum": "arama sürüyor",
+  "mesajlar": [
+   {
+    "kim": "asistan",
+    "metin": "Merhaba Ayşe Hanım, yarın **11:00**'deki diş kontrolünüzü hatırlatmak için arıyorum.",
+    "saat": "17:02"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Evet, hatırlıyorum ama biraz geç kalabilirim.",
+    "saat": "17:02"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Anladım. 15 dakika gecikebileceğinizi kliniğe not ediyorum. Başka bir şey var mı?",
+    "saat": "17:03"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Yok, teşekkürler. Görüşürüz.",
+    "saat": "17:03"
+   }
+  ],
+  "alt_metin": "Görüşmenin özeti **kliniğe yazılı** olarak iletilir.",
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "37_mesajin_parcalari",
+  "sablon": "adimlar",
+  "tema": "mor",
+  "etiket": "Bir kampanya mesajında",
+  "baslik": "Neler olabilir?",
+  "adimlar": [
+   {
+    "baslik": "Başlık",
+    "metin": "Yazı, görsel, video, PDF ya da konum."
+   },
+   {
+    "baslik": "Ana metin",
+    "metin": "Kişinin adıyla başlayan kısa ve net mesaj."
+   },
+   {
+    "baslik": "Alt not",
+    "metin": "Örneğin: “Durdurmak için Durdur yazın.”"
+   },
+   {
+    "baslik": "Düğmeler",
+    "metin": "Siteyi aç, ara, kodu kopyala; 10'a kadar."
+   }
+  ],
+  "buton": ""
+ },
+ {
+  "id": "38_bugun_kimin_randevusu",
+  "sablon": "soru",
+  "tema": "gece",
+  "soru": "BUGÜN KİMİN\nRANDEVUSU VAR?\n**HEMEN SÖYLE.**",
+  "cevap": "Uygulamayı aç, liste orada. **Kim, kaçta, ne için**; hepsi telefonunda.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "39_siteden_cevap",
+  "sablon": "buyuk_soz",
+  "tema": "acik",
+  "filigran": "WEB",
+  "ince_baslik": "Sitene giren\nziyaretçi soru sordu,",
+  "kalin_baslik": "cevabı\nsiteden aldı.",
+  "bilgi": "Sitendeki sohbet kutusu soruyu yanıtlar, iletişim bilgisini not eder.",
+  "buton": ""
+ },
+ {
+  "id": "40_on_kart",
+  "sablon": "sayi",
+  "tema": "mavi",
+  "etiket": "Kaydırmalı kart mesajı",
+  "sayi": "10",
+  "birim": "kart",
+  "baslik": "Tek mesajda vitrin.",
+  "metin": "Ürün ya da hizmetlerini kartlarla gönder; müşteri sağa kaydırarak baksın.",
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "41_ipucu_tekrar_eden_is",
+  "sablon": "ipucu",
+  "tema": "acik",
+  "etiket": "Otomasyon ipucu",
+  "no": "06",
+  "baslik": "Her gün tekrar ettiğin işi yaz.",
+  "metin": "Sipariş kaydı, ekibe iş verme, gün sonu raporu... Her gün aynı şekilde yapılan iş **otomasyona en uygun** iştir.",
+  "not": "Listeni getir, **akışını birlikte** çıkaralım."
+ },
+ {
+  "id": "42_hafta_sonu_nobet",
+  "sablon": "bildirim",
+  "tema": "mavi",
+  "ince_baslik": "Hafta sonu",
+  "kalin_baslik": "asistan nöbetteydi.",
+  "saat": "09:05",
+  "tarih": "Pazartesi",
+  "bildirimler": [
+   {
+    "baslik": "Soru yanıtlandı",
+    "metin": "Cumartesi 22:14 · Çalışma saatleri soruldu",
+    "zaman": "Cmt"
+   },
+   {
+    "baslik": "Randevu talebi",
+    "metin": "Pazar 11:40 · Ad, telefon ve saat alındı",
+    "zaman": "Paz"
+   },
+   {
+    "baslik": "Soru yanıtlandı",
+    "metin": "Pazar 19:02 · Fiyat bilgisi verildi",
+    "zaman": "Paz"
+   }
+  ],
+  "alt_metin": "Pazartesiye **cevapsız mesaj** kalmaz."
+ },
+ {
+  "id": "43_cekim_mi_yapay_zeka_mi",
+  "sablon": "karsilastirma",
+  "tema": "gece",
+  "etiket": "Tanıtım videosu",
+  "baslik": "Çekim mi,\nyapay zekâ mı?",
+  "sol_baslik": "Klasik çekim",
+  "sol_maddeler": [
+   "Çekim günü ve mekân",
+   "Kamera ve ekip ayarı",
+   "Oyuncu ya da seslendirmen",
+   "Kurgu için bekleme"
+  ],
+  "sag_baslik": "Yapay zekâ",
+  "sag_maddeler": [
+   "Konuyu iletmen yeter",
+   "Ses ve müzik hazır",
+   "Marka rengi ve logon",
+   "Dikey ve paylaşıma hazır"
+  ],
+  "buton": ""
+ },
+ {
+  "id": "44_oto_servis_memnuniyet",
+  "sablon": "sohbet",
+  "tema": "mor",
+  "rozet": "OTO SERVİSLER İÇİN",
+  "baslik": "Servisten sonra",
+  "vurgu": "asistan memnuniyet sordu.",
+  "asistan_adi": "Servis Asistanı",
+  "durum": "arama sürüyor",
+  "mesajlar": [
+   {
+    "kim": "asistan",
+    "metin": "Merhaba Mehmet Bey, dün aracınızın bakımı yapıldı. Her şey yolunda mı?",
+    "saat": "11:20"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Evet, gayet iyi. Sadece fren biraz sert geldi.",
+    "saat": "11:20"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Not ediyorum. Ekibimiz sizi arayıp kontrol için bir saat ayarlasın mı?",
+    "saat": "11:21"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Olur, öğleden sonra uygun.",
+    "saat": "11:21"
+   }
+  ],
+  "alt_metin": "Geri bildirim **not edilir**, özeti servise iletilir.",
+  "buton": ""
+ },
+ {
+  "id": "45_ipucu_once_dene",
+  "sablon": "ipucu",
+  "tema": "acik",
+  "etiket": "Kurulum notu",
+  "no": "07",
+  "baslik": "Yayına almadan müşteri gibi yaz.",
+  "metin": "Asistan hazır olunca önce kendin dene: fiyat sor, randevu iste, zor bir soru yaz. **İçine sinince** yayına al.",
+  "not": "Beğenmediğin cevabı **panelden** düzeltirsin."
+ },
+ {
+  "id": "46_ekip_calisiyor",
+  "sablon": "bildirim",
+  "tema": "mor",
+  "ince_baslik": "Ekip çalışıyor,",
+  "kalin_baslik": "sen takip ediyorsun.",
+  "saat": "15:30",
+  "tarih": "Salı",
+  "bildirimler": [
+   {
+    "baslik": "İş tamamlandı",
+    "metin": "Emre · 14:00 randevusu tamamlandı",
+    "zaman": "14:52"
+   },
+   {
+    "baslik": "Masraf eklendi",
+    "metin": "Malzeme alımı kasaya işlendi",
+    "zaman": "15:05"
+   },
+   {
+    "baslik": "Yeni randevu",
+    "metin": "Yarın 10:00 · Deniz'e verildi",
+    "zaman": "15:21"
+   }
+  ],
+  "alt_metin": "Ekip, kasa ve randevu **aynı uygulamada.**"
+ },
+ {
+  "id": "47_bayramda_mesajlar",
+  "sablon": "soru",
+  "tema": "mavi",
+  "soru": "BAYRAMDA\nDÜKKÂN KAPALI.\n**MESAJLAR?**",
+  "cevap": "Asistan bayramda da çalışır. Sorular yanıtlanır, randevu talepleri **listende birikir.**",
+  "buton": ""
+ },
+ {
+  "id": "48_gun_sonu_raporu",
+  "sablon": "buyuk_soz",
+  "tema": "gece",
+  "filigran": "GÜN",
+  "ince_baslik": "Günün özeti\nsen istemeden",
+  "kalin_baslik": "önüne\ngelir.",
+  "bilgi": "Gün sonu raporu kendiliğinden hazırlanır, telefonuna gelir.",
+  "buton": "AKIŞINI KURALIM"
+ },
+ {
+  "id": "49_duz_mu_gorselli_mi",
+  "sablon": "karsilastirma",
+  "tema": "mor",
+  "etiket": "Kampanya mesajı",
+  "baslik": "Düz yazı mı,\ngörselli mi?",
+  "sol_baslik": "Düz yazı",
+  "sol_maddeler": [
+   "Uzun bir paragraf",
+   "Ürünü hayal etmek gerekir",
+   "Adres linkte saklı",
+   "Ne yapacağı belirsiz"
+  ],
+  "sag_baslik": "Görselli",
+  "sag_maddeler": [
+   "Kısa metin, net teklif",
+   "Ürün görselde görünür",
+   "“Siteyi aç” düğmesi",
+   "Tek amaç, tek çağrı"
+  ],
+  "buton": ""
+ },
+ {
+  "id": "50_uc_kanal_tek_asistan",
+  "sablon": "sayi",
+  "tema": "acik",
+  "etiket": "Mesaj nereden gelirse",
+  "sayi": "3",
+  "birim": "kanal",
+  "baslik": "Tek asistan.",
+  "metin": "WhatsApp, Instagram ve web sitesi. Asistan her yerde **aynı bilgiyle** cevap verir.",
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "51_ipucu_fiyat_degisti",
+  "sablon": "ipucu",
+  "tema": "mavi",
+  "etiket": "Panel ipucu",
+  "no": "08",
+  "baslik": "Fiyat değişti mi? Panelden düzelt.",
+  "metin": "Fiyat ya da saat değişince panelden güncelle. Asistan **bir sonraki mesajda** yeni bilgiyle cevap verir.",
+  "not": "Kimseyi aramana, **beklemene gerek yok.**"
+ },
+ {
+  "id": "52_yarinki_randevu",
+  "sablon": "buyuk_soz",
+  "tema": "gece",
+  "filigran": "ALO",
+  "ince_baslik": "Yarınki randevuyu",
+  "kalin_baslik": "asistan\nhatırlattı.",
+  "bilgi": "Sesli asistan bir gün önce arar, onay alır, sonucu sana yazar.",
+  "buton": ""
+ },
+ {
+  "id": "53_mesaj_ucreti_kime",
+  "sablon": "soru",
+  "tema": "mor",
+  "soru": "MESAJ ÜCRETİNİ\n**KİME ÖDÜYORUM?**",
+  "cevap": "Mesaj ücretini doğrudan Meta'ya kendi kartınla ödersin. Rysone'a yalnızca **panel ücreti**.",
+  "buton": "WHATSAPP'TAN YAZ"
+ },
+ {
+  "id": "54_hazir_paket_yok",
+  "sablon": "sektorler",
+  "tema": "acik",
+  "etiket": "Kurulum bizden",
+  "baslik": "Sektörüne göre kurulur:",
+  "vurgu": "hazır paket yok.",
+  "etiketler": [
+   "Berber",
+   "Pilates",
+   "Fizyoterapi",
+   "Diyetisyen",
+   "Fotoğrafçı",
+   "Dövme stüdyosu",
+   "Emlak",
+   "Otel",
+   "Kafe",
+   "Eğitim kurumu",
+   "Halı yıkama",
+   "Oto servis",
+   "Mağaza",
+   "Spor salonu"
+  ],
+  "alt_metin": "Sektörünü yaz, anlatalım: **0536 919 89 86**",
+  "buton": "DEMO İSTE"
+ },
+ {
+  "id": "55_otel_site_talebi",
+  "sablon": "sohbet",
+  "tema": "gece",
+  "rozet": "OTELLER İÇİN",
+  "baslik": "Siteden soru geldi,",
+  "vurgu": "rezervasyon talebi alındı.",
+  "asistan_adi": "Otel Asistanı",
+  "mesajlar": [
+   {
+    "kim": "musteri",
+    "metin": "15-17 Ağustos için iki kişilik oda var mı? Kahvaltı dahil mi?",
+    "saat": "01:07"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Merhaba! Kahvaltı konaklamaya dahil. Bu tarihler için talebinizi hemen not edebilirim.",
+    "saat": "01:07"
+   },
+   {
+    "kim": "musteri",
+    "metin": "Harika, deniz manzaralı olursa sevinirim.",
+    "saat": "01:09"
+   },
+   {
+    "kim": "asistan",
+    "metin": "Not aldım. Ad ve telefonunuzu bırakırsanız ekibimiz sabah **teyit için** size dönecek.",
+    "saat": "01:09"
+   }
+  ],
+  "alt_metin": "Gece gelen talep **sabah listende** hazır bekler.",
+  "buton": ""
+ },
+ {
+  "id": "56_mesajdan_listeye",
+  "sablon": "adimlar",
+  "tema": "mavi",
+  "etiket": "Bir randevunun yolu",
+  "baslik": "Mesajdan\nlisteye",
+  "adimlar": [
+   {
+    "baslik": "Müşteri yazar",
+    "metin": "Asistan adı, telefonu ve saati not eder."
+   },
+   {
+    "baslik": "Kayıt açılır",
+    "metin": "Randevu listeye kendiliğinden eklenir."
+   },
+   {
+    "baslik": "Bildirim gelir",
+    "metin": "Telefonuna yeni kayıt bildirimi düşer."
+   },
+   {
+    "baslik": "Takip sende",
+    "metin": "Uygulamadan ya da bilgisayardan bakarsın."
+   }
+  ],
+  "buton": "BİLGİ AL"
+ },
+ {
+  "id": "57_videon_geldi",
+  "sablon": "bildirim",
+  "tema": "mor",
+  "ince_baslik": "Kamera açmadın,",
+  "kalin_baslik": "videon geldi.",
+  "saat": "18:00",
+  "tarih": "Perşembe",
+  "bildirimler": [
+   {
+    "baslik": "Senaryo taslağı",
+    "metin": "Kampanya videosu için taslak hazır",
+    "zaman": "Taslak"
+   },
+   {
+    "baslik": "Onay alındı",
+    "metin": "Senaryo onaylandı, üretim başladı",
+    "zaman": "Onay"
+   },
+   {
+    "baslik": "Video teslim",
+    "metin": "Dikey video indirilmeye hazır",
+    "zaman": "Teslim"
+   }
+  ],
+  "alt_metin": "Instagram, TikTok ve WhatsApp durumu için **dikey.**"
+ },
+ {
+  "id": "58_yedi_cozum",
+  "sablon": "sayi",
+  "tema": "mavi",
+  "etiket": "Rysone ne yapar?",
+  "sayi": "7",
+  "birim": "çözüm",
+  "baslik": "İşine hangisi lazımsa.",
+  "metin": "Mesaj ve arama asistanı, toplu mesaj, takip, video, otomasyon, sosyal medya.",
+  "buton": "WHATSAPP'TAN YAZ"
+ },
+ {
+  "id": "59_her_isin_tekrari",
+  "sablon": "sektorler",
+  "tema": "gece",
+  "etiket": "İşe özel otomasyon",
+  "baslik": "Her işin tekrarı farklı:",
+  "vurgu": "akış da ona göre.",
+  "etiketler": [
+   "Restoran",
+   "Halı yıkama",
+   "Mobilya mağazası",
+   "Oto servis",
+   "Eğitim kurumu",
+   "Kafe",
+   "Otel",
+   "Spor salonu",
+   "Güzellik merkezi",
+   "Diş kliniği",
+   "Kuaför",
+   "Veteriner"
+  ],
+  "alt_metin": "Sipariş, görev, durum mesajı, rapor: **senin akışınla.**",
+  "buton": "AKIŞINI KURALIM"
+ },
+ {
+  "id": "60_elle_paylasilmadi",
+  "sablon": "buyuk_soz",
+  "tema": "acik",
+  "filigran": "OTO",
+  "ince_baslik": "Bu hikâye\nelle paylaşılmadı.",
+  "kalin_baslik": "Kendiliğinden\nyayında.",
+  "bilgi": "Sosyal medya otomasyonu: içerik hazır, paylaşım her gün kendiliğinden.",
+  "buton": ""
+ }
 ]
