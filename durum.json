@@ -1,4 +1,14 @@
 {
-  "hikaye": {"siradaki": 0, "son_tarih": null},
-  "gonderi": {"siradaki": 0, "son_tarih": null}
+  "hikaye": {
+    "siradaki": 1,
+    "son_tarih": "2026-12-03",
+    "son_gorsel": "01_whatsapp_musterideyken.jpg",
+    "son_medya_id": "18016040090768118"
+  },
+  "gonderi": {
+    "siradaki": 1,
+    "son_tarih": "2026-12-03",
+    "son_gorsel": "01_uc_tur_mesaj.jpg",
+    "son_medya_id": "18120823451045302"
+  }
 }
