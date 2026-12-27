@@ -1,5 +1,5 @@
 """Sıradaki görseli Instagram'da paylaşır, durum.json'u günceller.
-kullanım: python paylas.py hikaye|gonderi
+kullanım: python paylas.py hikaye|gonderi|reels
 
 Ortam değişkenleri:
   IG_USER_ID, IG_ACCESS_TOKEN   (GitHub Secrets)
@@ -44,10 +44,52 @@ def aciklama(ad):
     return f"{metin}\n\n{ETIKETLER}"
 
 
+def reels():
+    """icerik/reels.json'daki, tarihi gelmiş ve henüz paylaşılmamış ilk videoyu paylaşır (günde en fazla 1)."""
+    ig_id = os.environ["IG_USER_ID"]
+    token = os.environ["IG_ACCESS_TOKEN"]
+    kuru = os.environ.get("KURU") == "1"
+    bugun = os.environ.get("BUGUN") or datetime.now(timezone(timedelta(hours=3))).date().isoformat()
+    kuyruk = json.loads((KOK / "icerik" / "reels.json").read_text(encoding="utf-8"))
+    tum_durum = json.loads(DURUM.read_text()) if DURUM.exists() else {}
+    d = tum_durum.get("reels", {"yapilan": []})
+    if d.get("son_tarih") == bugun and os.environ.get("ZORLA") != "1":
+        print("reels: bugün zaten paylaşıldı; atlanıyor.")
+        return
+    bekleyen = [k for k in kuyruk if k["url"] not in d["yapilan"] and k["tarih"] <= bugun]
+    if not bekleyen:
+        print("reels: paylaşılacak video yok.")
+        return
+    k = bekleyen[0]
+    print(f"reels paylaşılıyor: {k['url']}")
+    if kuru:
+        print("KURU: API çağrılmadı.\n--- açıklama ---\n" + k["aciklama"])
+        return
+    taban = api_tabani(token)
+    kap_id = istek("POST", f"{taban}/{ig_id}/media", data={
+        "media_type": "REELS", "share_to_feed": "true", "video_url": k["url"],
+        "caption": k["aciklama"], "access_token": token})["id"]
+    for _ in range(60):
+        s = istek("GET", f"{taban}/{kap_id}", params={"fields": "status_code", "access_token": token})
+        if s.get("status_code") == "FINISHED":
+            break
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            sys.exit(f"Kapsayıcı hatası: {s}")
+        time.sleep(5)
+    else:
+        sys.exit("Reels kapsayıcısı 300 sn içinde hazır olmadı.")
+    yayin = istek("POST", f"{taban}/{ig_id}/media_publish", data={"creation_id": kap_id, "access_token": token})
+    print(f"Reels paylaşıldı, medya id: {yayin['id']}")
+    tum_durum["reels"] = {"yapilan": d["yapilan"] + [k["url"]], "son_tarih": bugun, "son_medya_id": yayin["id"]}
+    DURUM.write_text(json.dumps(tum_durum, ensure_ascii=False, indent=2) + "\n")
+
+
 def main():
     tur = sys.argv[1]
+    if tur == "reels":
+        return reels()
     if tur not in ("hikaye", "gonderi"):
-        sys.exit("kullanım: python paylas.py hikaye|gonderi")
+        sys.exit("kullanım: python paylas.py hikaye|gonderi|reels")
     ig_id = os.environ["IG_USER_ID"]
     token = os.environ["IG_ACCESS_TOKEN"]
     taban_url = os.environ["GORSEL_TABAN_URL"].rstrip("/")

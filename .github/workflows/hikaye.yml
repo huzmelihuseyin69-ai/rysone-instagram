@@ -11,7 +11,7 @@ on:
       tur:
         description: "Ne paylaşılsın?"
         type: choice
-        options: [ikisi, hikaye, gonderi]
+        options: [ikisi, hikaye, gonderi, reels]
         default: ikisi
       zorla:
         description: "Bugün paylaşıldıysa da paylaş"
@@ -48,11 +48,14 @@ jobs:
           echo "TUR=$(tr -d '[:space:]' < tetik/zorla.txt)" >> "$GITHUB_ENV"
           echo "ZORLA=1" >> "$GITHUB_ENV"
       - name: Hikâye
-        if: env.TUR != 'gonderi'
+        if: env.TUR == 'ikisi' || env.TUR == 'hikaye'
         run: python paylas.py hikaye
       - name: Gönderi
-        if: ${{ !cancelled() && env.TUR != 'hikaye' }}
+        if: ${{ !cancelled() && (env.TUR == 'ikisi' || env.TUR == 'gonderi') }}
         run: python paylas.py gonderi
+      - name: Reels
+        if: ${{ !cancelled() && (env.TUR == 'ikisi' || env.TUR == 'reels') }}
+        run: python paylas.py reels
       - name: Durumu kaydet
         if: ${{ !cancelled() }}
         run: |
