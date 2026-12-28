@@ -1,14 +1,21 @@
 {
   "hikaye": {
-    "siradaki": 19,
-    "son_tarih": "2026-12-27",
-    "son_gorsel": "19_her_isin_duyurusu.jpg",
-    "son_medya_id": "18129389429013254"
+    "siradaki": 20,
+    "son_tarih": "2026-12-28",
+    "son_gorsel": "20_ipucu_musteriyi_tani.jpg",
+    "son_medya_id": "17877529983637244"
   },
   "gonderi": {
     "siradaki": 10,
     "son_tarih": "2026-12-27",
     "son_gorsel": "10_bir_siparis_kac_adim.jpg",
     "son_medya_id": "17998966290097935"
+  },
+  "reels": {
+    "yapilan": [
+      "https://rysone-dm-asistan.vercel.app/reels/otel.mp4"
+    ],
+    "son_tarih": "2026-12-28",
+    "son_medya_id": "18143792767646821"
   }
 }
