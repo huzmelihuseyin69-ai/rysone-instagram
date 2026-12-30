@@ -1,9 +1,9 @@
 {
   "hikaye": {
-    "siradaki": 21,
-    "son_tarih": "2026-12-29",
-    "son_gorsel": "21_elle_mi_asistanla_mi.jpg",
-    "son_medya_id": "18122708873601668"
+    "siradaki": 22,
+    "son_tarih": "2026-12-30",
+    "son_gorsel": "22_hali_durum_mesaji.jpg",
+    "son_medya_id": "17910884562353316"
   },
   "gonderi": {
     "siradaki": 11,
@@ -14,9 +14,10 @@
   "reels": {
     "yapilan": [
       "https://rysone-dm-asistan.vercel.app/reels/otel.mp4",
-      "https://rysone-dm-asistan.vercel.app/reels/guzellik_diyetisyen.mp4"
+      "https://rysone-dm-asistan.vercel.app/reels/guzellik_diyetisyen.mp4",
+      "https://rysone-dm-asistan.vercel.app/reels/eticaret.mp4"
     ],
-    "son_tarih": "2026-12-29",
-    "son_medya_id": "18120136169523636"
+    "son_tarih": "2026-12-30",
+    "son_medya_id": "18142632610654051"
   }
 }
